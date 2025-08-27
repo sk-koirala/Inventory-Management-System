@@ -1,0 +1,343 @@
+{
+  "inventory": [
+    [
+      "W1",
+      "Widget-Red",
+      "Widget",
+      3.5,
+      1,
+      false,
+      []
+    ],
+    [
+      "W2",
+      "Widget-Blue",
+      "Widget",
+      4.0,
+      39,
+      false,
+      []
+    ],
+    [
+      "B1",
+      "Bolt-M4",
+      "Hardware",
+      0.1,
+      492,
+      false,
+      []
+    ],
+    [
+      "N1",
+      "Nut-M4",
+      "Hardware",
+      0.08,
+      492,
+      false,
+      []
+    ],
+    [
+      "P1",
+      "Plate-10cm",
+      "MetalPart",
+      1.2,
+      116,
+      false,
+      []
+    ],
+    [
+      "KIT_A",
+      "Starter-Kit-A",
+      "Kit",
+      0.0,
+      0,
+      true,
+      [
+        [
+          "B1",
+          2
+        ],
+        [
+          "N1",
+          2
+        ],
+        [
+          "P1",
+          1
+        ],
+        [
+          "W1",
+          1
+        ]
+      ]
+    ],
+    [
+      "14",
+      "Stockroad",
+      "gemini",
+      13.0,
+      100,
+      false,
+      []
+    ],
+    [
+      "X1",
+      "Extra-Widget",
+      "Widget",
+      2.0,
+      4,
+      false,
+      []
+    ],
+    [
+      "BUNDLE1",
+      "Starter_Bundle",
+      "Bundle",
+      0.0,
+      0,
+      true,
+      [
+        [
+          "W2",
+          1
+        ],
+        [
+          "X1",
+          1
+        ]
+      ]
+    ]
+  ],
+  "ledger": [
+    {
+      "timestamp": 1756310278.3287134,
+      "action": "ADD_PRODUCT",
+      "sku": "W1",
+      "qty": 50,
+      "note": "Added Widget-Red (composite=False)"
+    },
+    {
+      "timestamp": 1756310278.3287206,
+      "action": "ADD_PRODUCT",
+      "sku": "W2",
+      "qty": 40,
+      "note": "Added Widget-Blue (composite=False)"
+    },
+    {
+      "timestamp": 1756310278.328723,
+      "action": "ADD_PRODUCT",
+      "sku": "B1",
+      "qty": 500,
+      "note": "Added Bolt-M4 (composite=False)"
+    },
+    {
+      "timestamp": 1756310278.3287244,
+      "action": "ADD_PRODUCT",
+      "sku": "N1",
+      "qty": 500,
+      "note": "Added Nut-M4 (composite=False)"
+    },
+    {
+      "timestamp": 1756310278.3287263,
+      "action": "ADD_PRODUCT",
+      "sku": "P1",
+      "qty": 120,
+      "note": "Added Plate-10cm (composite=False)"
+    },
+    {
+      "timestamp": 1756310278.3287327,
+      "action": "ADD_PRODUCT",
+      "sku": "KIT_A",
+      "qty": 0,
+      "note": "Added Starter-Kit-A (composite=True)"
+    },
+    {
+      "timestamp": 1756311244.21214,
+      "action": "ADD_PRODUCT",
+      "sku": "14",
+      "qty": 100,
+      "note": "Added Stockroad (composite=False)"
+    },
+    {
+      "timestamp": 1756311667.2852755,
+      "action": "ORDER_PLACED",
+      "sku": "KIT_A",
+      "qty": 1,
+      "note": "Order#1 placed"
+    },
+    {
+      "timestamp": 1756311667.286461,
+      "action": "STOCK_CHANGE",
+      "sku": "B1",
+      "qty": -2,
+      "note": "Reserved for order KIT_A x1"
+    },
+    {
+      "timestamp": 1756311667.286461,
+      "action": "STOCK_CHANGE",
+      "sku": "N1",
+      "qty": -2,
+      "note": "Reserved for order KIT_A x1"
+    },
+    {
+      "timestamp": 1756311667.286461,
+      "action": "STOCK_CHANGE",
+      "sku": "P1",
+      "qty": -1,
+      "note": "Reserved for order KIT_A x1"
+    },
+    {
+      "timestamp": 1756311667.286461,
+      "action": "STOCK_CHANGE",
+      "sku": "W1",
+      "qty": -1,
+      "note": "Reserved for order KIT_A x1"
+    },
+    {
+      "timestamp": 1756311667.286461,
+      "action": "ORDER_FULFILLED",
+      "sku": "KIT_A",
+      "qty": 1,
+      "note": "Order#1 fulfilled"
+    },
+    {
+      "timestamp": 1756312147.1316032,
+      "action": "ADD_PRODUCT",
+      "sku": "X1",
+      "qty": 5,
+      "note": "Added Extra-Widget (composite=False)"
+    },
+    {
+      "timestamp": 1756312244.7764347,
+      "action": "ADD_PRODUCT",
+      "sku": "BUNDLE1",
+      "qty": 0,
+      "note": "Added Starter_Bundle (composite=True)"
+    },
+    {
+      "timestamp": 1756312291.66303,
+      "action": "STOCK_CHANGE",
+      "sku": "W1",
+      "qty": -45,
+      "note": "Manual stock update"
+    },
+    {
+      "timestamp": 1756312367.964661,
+      "action": "ORDER_PLACED",
+      "sku": "KIT_A",
+      "qty": 3,
+      "note": "Order#2 placed"
+    },
+    {
+      "timestamp": 1756312418.3489017,
+      "action": "ORDER_PLACED",
+      "sku": "KIT_A",
+      "qty": 4,
+      "note": "Order#3 placed"
+    },
+    {
+      "timestamp": 1756312455.7617316,
+      "action": "ORDER_PLACED",
+      "sku": "BUNDLE1",
+      "qty": 1,
+      "note": "Order#4 placed"
+    },
+    {
+      "timestamp": 1756312474.7616065,
+      "action": "STOCK_CHANGE",
+      "sku": "B1",
+      "qty": -6,
+      "note": "Reserved for order KIT_A x3"
+    },
+    {
+      "timestamp": 1756312474.7616065,
+      "action": "STOCK_CHANGE",
+      "sku": "N1",
+      "qty": -6,
+      "note": "Reserved for order KIT_A x3"
+    },
+    {
+      "timestamp": 1756312474.7616065,
+      "action": "STOCK_CHANGE",
+      "sku": "P1",
+      "qty": -3,
+      "note": "Reserved for order KIT_A x3"
+    },
+    {
+      "timestamp": 1756312474.7616065,
+      "action": "STOCK_CHANGE",
+      "sku": "W1",
+      "qty": -3,
+      "note": "Reserved for order KIT_A x3"
+    },
+    {
+      "timestamp": 1756312474.7616065,
+      "action": "ORDER_FULFILLED",
+      "sku": "KIT_A",
+      "qty": 3,
+      "note": "Order#2 fulfilled"
+    },
+    {
+      "timestamp": 1756312522.5277684,
+      "action": "BACKORDERED",
+      "sku": "KIT_A",
+      "qty": 4,
+      "note": "Order#3 backordered"
+    },
+    {
+      "timestamp": 1756312522.5277684,
+      "action": "STOCK_CHANGE",
+      "sku": "W2",
+      "qty": -1,
+      "note": "Reserved for order BUNDLE1 x1"
+    },
+    {
+      "timestamp": 1756312522.5277684,
+      "action": "STOCK_CHANGE",
+      "sku": "X1",
+      "qty": -1,
+      "note": "Reserved for order BUNDLE1 x1"
+    },
+    {
+      "timestamp": 1756312522.5277684,
+      "action": "ORDER_FULFILLED",
+      "sku": "BUNDLE1",
+      "qty": 1,
+      "note": "Order#4 fulfilled"
+    },
+    {
+      "timestamp": 1756312602.621063,
+      "action": "TRUCK_UNLOAD",
+      "sku": "BUNDLE1",
+      "qty": 1,
+      "note": "Order#4 unloaded"
+    }
+  ],
+  "orders_queue": [],
+  "backorders_heap": [
+    [
+      1756312418.3489017,
+      0,
+      {
+        "order_id": 3,
+        "sku": "KIT_A",
+        "qty": 4,
+        "created_at": 1756312418.3489017
+      }
+    ]
+  ],
+  "truck_stack": [
+    [
+      1,
+      "KIT_A",
+      1
+    ],
+    [
+      2,
+      "KIT_A",
+      3
+    ]
+  ],
+  "next_order_id": 5,
+  "bo_counter": 1
+}
